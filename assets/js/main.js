@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const data = buildMessage();
-      const waUrl = `https://wa.me/576042041973?text=${encodeURIComponent(data.text)}`;
+      const waUrl = `https://wa.me/572041973?text=${encodeURIComponent(data.text)}`;
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     });
   }
