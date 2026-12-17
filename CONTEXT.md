@@ -12,7 +12,7 @@ Este documento sirve como referencia de contexto para asistentes de IA y desarro
 - **Dominio:** `www.solumarket.co`
 - **Ubicación:** Medellín, Antioquia, Colombia
 - **Teléfono fijo:** `2041973` (`+57 604 2041973`)
-- **WhatsApp:** `2041973` (`https://wa.me/572041973`)
+- **WhatsApp:** `2041973` (`https://wa.me/5742041973`)
 - **Correo electrónico:** `info@solumarket.co`
 - **Carpeta fuente de documentación comercial (local):** `C:\Users\Andres\Documents\Market` (contiene facturas, cotizaciones, brochure corporativo, logo original `Logo.png` e imágenes en `Sitio\`).
 
