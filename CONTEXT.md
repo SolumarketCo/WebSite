@@ -11,12 +11,12 @@ Este documento sirve como referencia de contexto para asistentes de IA y desarro
 - **NIT:** `900959439-0`
 - **Dominio:** `www.solumarket.co`
 - **Ubicación:** Medellín, Antioquia, Colombia
-- **Teléfono fijo:** `4172394` (`+57 604 4172394`)
-- **WhatsApp:** `4172394` (`https://wa.me/576044172394`)
+- **Teléfono fijo:** `2041973` (`+57 604 2041973`)
+- **WhatsApp:** `2041973` (`https://wa.me/576042041973`)
 - **Correo electrónico:** `info@solumarket.co`
 - **Carpeta fuente de documentación comercial (local):** `C:\Users\Andres\Documents\Market` (contiene facturas, cotizaciones, brochure corporativo, logo original `Logo.png` e imágenes en `Sitio\`).
 
-> **Nota importante sobre contacto:** Aunque algunos documentos antiguos mencionan otro número móvil, los datos oficiales y vigentes para el sitio web son: Teléfono fijo `4172394`, WhatsApp `4172394` y correo `info@solumarket.co`.
+> **Nota importante sobre contacto:** Aunque algunos documentos antiguos mencionan otro número móvil, los datos oficiales y vigentes para el sitio web son: Teléfono fijo `2041973`, WhatsApp `2041973` y correo `info@solumarket.co`.
 
 ---
 
